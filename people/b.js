@@ -1,4 +1,4 @@
-// Authors with a surname in B: [name, papers, place in PICKLERS or [P,I,C,K,L,E], permissive pickle]. A letter is [title, position, journal, year], or [slot, position] if it is only in a title already used for that slot, or 0 for no title. A permissive pickle is the fewest titles that supply all six letters: [title, positions of P I C K L E or -1, journal, year].
+// Authors with a surname in B: [name, papers, place in PICKLERS or [P,I,C,K,L,E], permissive pickle]. A letter is [title, position, journal, year], or [slot, position] if it is only in a title already used for that slot, or 0 for no title. A permissive pickle is the fewest titles that supply all six letters: [title, positions of P I C K L E or -1, journal, year]. A name in quotation marks at the end is an earlier surname to search by.
 people("b",[
 ["A. Back",4,[0,["Scotus on the Consistency of the Incarnation and the Trinity",33,92,1998],["Avicenna Conception of the Modalities",9,92,1992],0,0,0]],
 ["A. Backe",2,[["The Likelihood Principle and the Reliability of Experiments",15,11,1999],[4,48],0,0,["Dewey and the Reflex Arc: The Limits of James’s Influence",30,93,1999],[0,48]]],
@@ -2964,7 +2964,7 @@ people("b",[
 ["Rene Baston",6,[["Beyond Prediction: A New Paradigm for Understanding Suicide Risk",7,12,2024],["Implicit Attitudes and Implicit Prejudices",0,27,2016],["Two Flaws Concerning Belief Accounts of Implicit Biases",10,27,2018],0,0,0]],
 ["Rene ten Bos",1,[0,0,0,0,0,0]],
 ["Rene Van Den Brink",2,[["Sharing the Surplus and Proportional Values",24,109,2022],0,["Consistency, Population Solidarity, and Egalitarian Solutions for Tu-Games",0,109,2016],0,0,[2,40]]],
-["Renee Jorgensen Bolinger",10,[["The Pragmatics of Slurs",4,9,2017],["The Rational Impermissibility of Accepting (Some) Racial Generalizations",13,12,2020],["Moral Risk and Communicating Consent",15,107,2019],0,0,["Varieties of Moral Encroachment",19,42,2020]]],
+["Renée Jorgensen",12,[["The Pragmatics of Slurs",4,9,2017],["The Rational Impermissibility of Accepting (Some) Racial Generalizations",13,12,2020],["Moral Risk and Communicating Consent",15,107,2019],0,["The Social Life of Prejudice",11,20,2024],["Varieties of Moral Encroachment",19,42,2020]],null,"Bolinger"],
 ["Reuven Brandt",4,[["Gamete Donation, the Responsibility Objection, and Procreative Responsibilities",51,85,2021],0,["Procreative Obligations and the Directed Duty of Care",49,85,2024],["Mitochondrial Donation and “The Right to Know’",41,48,2016],0,0]],
 ["Rhys Borchert",3,[["In Praise of Animals",3,38,2023],0,0,0,0,0]],
 ["Riana J. Betzler",2,[0,0,0,[5,55],["Is Statistical Learning a Mechanism?",15,27,2016],["Two Sources of Normativity in Enthusiastic Accounts of Kinds",30,37,2024]]],

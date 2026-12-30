@@ -1,4 +1,4 @@
-// Authors with a surname in J: [name, papers, place in PICKLERS or [P,I,C,K,L,E], permissive pickle]. A letter is [title, position, journal, year], or [slot, position] if it is only in a title already used for that slot, or 0 for no title. A permissive pickle is the fewest titles that supply all six letters: [title, positions of P I C K L E or -1, journal, year].
+// Authors with a surname in J: [name, papers, place in PICKLERS or [P,I,C,K,L,E], permissive pickle]. A letter is [title, position, journal, year], or [slot, position] if it is only in a title already used for that slot, or 0 for no title. A permissive pickle is the fewest titles that supply all six letters: [title, positions of P I C K L E or -1, journal, year]. A name in quotation marks at the end is an earlier surname to search by.
 people("j",[
 ["A. B. Johnson",1,[0,0,0,["Kant’s Empirical Hedonism",0,35,2005],0,[3,7]]],
 ["A. Cecile J. W. Janssens",1,[["Personal Utility in Genomic Testing: is There Such a Thing?",0,48,2015],0,0,0,0,0]],
@@ -680,7 +680,7 @@ people("j",[
 ["Reese Johnston",2,[0,["Complexity of Index Sets of Descriptive Set-Theoretic Notions",14,101,2022],["Computability in Uncountable Binary Trees",0,101,2019],0,0,0]],
 ["Renaud Jardri",1,[["Hallucinations Toward a Dialogue Between Phenomenology and Brain Imaging Research?",41,19,2016],[0,65],0,0,0,0]],
 ["Rene Jagnow",9,[["Twofold Pictorial Experience",8,13,2021],["Representationalism, Double Vision, and Afterimages: A Response to Isik Sarihan",67,80,2020],["Colour Discrimination and Monitoring Theories of Consciousness",0,14,2012],0,0,["Experiencing Atmospheres in Paintings",0,65,2024]]],
-["Renée Jorgensen",2,[[4,19],["Algorithms and the Individual in Criminal Law",19,6,2022],[1,33],0,["The Social Life of Prejudice",11,20,2024],0]],
+["Renée Jorgensen",12,[["The Pragmatics of Slurs",4,9,2017],["The Rational Impermissibility of Accepting (Some) Racial Generalizations",13,12,2020],["Moral Risk and Communicating Consent",15,107,2019],0,["The Social Life of Prejudice",11,20,2024],["Varieties of Moral Encroachment",19,42,2020]],null,"Bolinger"],
 ["Renling Jin",3,[["Slow P-Point Ultrafilters",5,101,2020],["An Integer Construction of Infinitesimals: Toward a Theory of Eudoxus Hyperreals",3,59,2012],[1,11],0,0,[1,62]]],
 ["Richard H. Jones",1,[["Pure Consciousness, Intentionality, Selflessness, and the Philosophers’ Syndrome",0,19,2024],[0,20],[0,5],0,0,0]],
 ["Richard Johns",3,[["Probability and Symmetry",0,11,2001],0,[5,32],0,["Self-Organisation in Dynamical Systems: A Limiting Result",42,12,2011],["Epistemic Theories of Objective Chance",0,12,2020]]],
