@@ -351,7 +351,7 @@ const shelf={},waiting={};
 window.people=(l,rows)=>{shelf[l]=rows};
 const fetchShelf=l=>shelf[l]?Promise.resolve(shelf[l]):waiting[l]??=new Promise(done=>{const t=document.createElement('script');t.src='people/'+l+'.js';t.onload=()=>done(shelf[l]||[]);t.onerror=()=>{delete waiting[l];done([])};document.head.append(t)});
 let found=[];
-const samples=['Timothy Williamson','Philip Pettit','Jennifer Nagel','Kit Fine'];
+const samples=['Maegan Fairchild','Timothy Williamson','Jennifer Nagel','Kit Fine'];
 const chips=(a,lead)=>$('hits').innerHTML=(lead?`<p class="note" style="margin:4px 0 0;width:100%">${esc(lead)}</p>`:'')+a.map(n=>`<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join('');
 let shown=null;
 function verdict(rec){
