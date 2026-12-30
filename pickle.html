@@ -48,7 +48,7 @@ nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
 <div>
 <h1>Publishing for the Pickle</h1>
 <p>Publishing for the Pickle (PFTP) is a guide to who in philosophy has spelled PICKLE with the words in their paper titles. It tracks one public marker of standout published work. That marker is PICKLE.</p>
-<ul class="figs"><li><b>842</b>picklers</li><li><b>39,469</b>authors checked</li><li><b>92,177</b>articles, 1992–2024</li></ul>
+<ul class="figs"><li><b>842</b>picklers</li><li><b>39,468</b>authors checked</li><li><b>92,177</b>articles, 1992–2024</li></ul>
 <p style="margin:22px 0 0;font-size:15px">This is a parody. The people, papers and numbers are real.</p>
 </div>
 <svg viewBox="0 0 480 520" role="img" aria-label="A jar of six gherkins, each marked with one letter, spelling PICKLE">
@@ -106,7 +106,7 @@ nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
 <h2>Has your philosopher pickled?</h2>
 <div class="two">
 <div>
-<p>Look up any of the 39,469 authors in our records, whether or not they have pickled.</p>
+<p>Look up any of the 39,468 authors in our records, whether or not they have pickled.</p>
 <label for="q" style="font-weight:600">Author’s name</label>
 <input class="find" id="q" type="search" placeholder="Surname, or full name" autocomplete="off" spellcheck="false">
 <div class="chips" id="hits"></div>
@@ -210,9 +210,9 @@ What We Owe to Our Referees</textarea>
 <div class="two" style="margin-top:20px">
 <div>
 <p>Only 6,876 of the 92,177 titles contain a word beginning with K, about one in thirteen. Nearly seven in ten of those come from Kant or some form of the word “know”. Kantians and epistemologists therefore enjoy a structural advantage, which we have decided not to correct for.</p>
-<h3 style="margin-top:28px">3,059 philosophers are one letter short</h3>
+<h3 style="margin-top:28px">3,060 philosophers are one letter short</h3>
 <div class="bars need">
-<div class="hot"><span>K</span><i style="width:100%"></i><b>1,880</b></div>
+<div class="hot"><span>K</span><i style="width:100%"></i><b>1,881</b></div>
 <div><span>L</span><i style="width:32.5%"></i><b>611</b></div>
 <div><span>I</span><i style="width:13.6%"></i><b>255</b></div>
 <div><span>E</span><i style="width:9.8%"></i><b>186</b></div>
@@ -370,7 +370,7 @@ async function look(open){
   const rows=(await Promise.all([...new Set(t.map(x=>x[0]))].map(fetchShelf))).flat();
   if($('q').value.trim()!==raw)return;
   const seen=new Set(),score=(w,n)=>{const z=t.at(-1);return fold(n).split(' ').at(-1)===z?0:w.at(-1)===z?1:w.at(-1).startsWith(z)?2:3};
-  found=rows.filter(r=>!seen.has(r[0]+r[1])&&seen.add(r[0]+r[1])).map(r=>[r,fold(r[0]).split(/[^a-z]+/).filter(Boolean)])
+  found=rows.filter(r=>!seen.has(r[0]+r[1])&&seen.add(r[0]+r[1])).map(r=>[r,fold(r[0]+' '+(r[4]||'')).split(/[^a-z]+/).filter(Boolean)])
     .filter(([,w])=>t.every(x=>w.some(y=>y.startsWith(x)||y.length===1&&x.startsWith(y)))&&t.some(x=>w.slice(1).concat(w.length<2?w:[]).some(y=>y.length>1&&y.startsWith(x))))
     .sort((a,b)=>score(a[1],a[0][0])-score(b[1],b[0][0])||b[0][1]-a[0][1]).map(x=>x[0]);
   const exact=found.filter(r=>fold(r[0])===fold(raw)),pick=exact.length===1?exact[0]:found.length===1||open?found[0]:null;
